@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afro Frog | The Music Memecoin</title>
+<meta name="description" content="Afro Frog is a music-themed memecoin built around Afrobeat and amapiano culture. Memecoins are highly speculative. Not financial advice.">
+<meta property="og:title" content="Afro Frog | The Music Memecoin">
+<meta property="og:description" content="A frog, a pair of headphones and a lot of rhythm.">
+<meta name="theme-color" content="#06110b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2306110b'/><circle cx='50' cy='56' r='30' fill='%2343e08a'/><circle cx='34' cy='34' r='10' fill='%2343e08a'/><circle cx='66' cy='34' r='10' fill='%2343e08a'/><circle cx='34' cy='34' r='4' fill='%2306110b'/><circle cx='66' cy='34' r='4' fill='%2306110b'/></svg>">
+<style>
+:root{--bg:#06110b;--bg2:#0b1d13;--card:#0e2418;--line:#1b3b29;--tx:#ecf7ef;--mut:#8fb09c;--g:#43e08a;--y:#ffd23f;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:66px}
+body{background:var(--bg);color:var(--tx);font-family:var(--sans);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:76px 0}
+h1,h2,h3{line-height:1.1;letter-spacing:-.02em}
+h2{font-size:clamp(1.9rem,5vw,2.7rem);margin-bottom:10px}
+.kick{font-family:var(--mono);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--y);margin-bottom:8px}
+.sub{color:var(--mut);max-width:580px;margin-bottom:30px}
+.btn{display:inline-block;padding:14px 26px;border-radius:12px;font-weight:700;border:2px solid var(--g);cursor:pointer;font-family:inherit;font-size:.95rem;background:none;color:var(--tx);transition:.2s}
+.btn.g{background:var(--g);color:#052212}
+.btn.g:hover{background:#6af0a6;transform:translateY(-1px)}
+.btn:not(.g):hover{background:rgba(67,224,138,.12)}
+nav{position:sticky;top:0;z-index:20;background:rgba(6,17,11,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:58px}
+.logo{font-weight:800;font-size:1.1rem}.logo b{color:var(--g)}
+nav ul{display:flex;gap:20px;list-style:none;padding:0;font-size:.88rem;color:var(--mut)}
+@media(max-width:700px){nav ul li:not(:last-child){display:none}}
+.hero{padding:70px 0 60px;background:repeating-linear-gradient(135deg,transparent 0 22px,rgba(255,210,63,.045) 22px 24px),radial-gradient(circle at 78% 30%,rgba(67,224,138,.16),transparent 55%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-width:280px;margin:0 auto}}
+.tag{display:inline-block;font-family:var(--mono);font-size:.75rem;border:1px solid var(--line);padding:6px 12px;border-radius:99px;color:var(--y);margin-bottom:18px}
+h1{font-size:clamp(3rem,11vw,5.6rem);font-weight:900}
+h1 em{font-style:normal;color:var(--g)}
+.hero p.l{color:var(--mut);font-size:1.1rem;max-width:480px;margin:16px 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.bob{animation:bob 3s ease-in-out infinite;transform-origin:center}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.eq{display:flex;gap:5px;align-items:flex-end;height:34px;margin-top:26px}
+.eq i{width:6px;background:var(--y);border-radius:3px;animation:eq 1s ease-in-out infinite}
+.eq i:nth-child(2n){animation-delay:.25s;background:var(--g)}.eq i:nth-child(3n){animation-delay:.5s}
+@keyframes eq{0%,100%{height:6px}50%{height:32px}}
+@media(prefers-reduced-motion:reduce){.bob,.eq i{animation:none}.eq i{height:16px}html{scroll-behavior:auto}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.ca{display:flex;gap:10px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:10px 10px 10px 16px;font-family:var(--mono);font-size:.85rem;word-break:break-all;justify-content:space-between}
+.ca button{flex-shrink:0;padding:10px 18px;font-size:.85rem}
+.tok b{display:block;font-size:1.7rem;color:var(--g)}.tok span{color:var(--mut);font-size:.88rem}
+.step{counter-increment:s}
+.step:before{content:counter(s,decimal-leading-zero);font-family:var(--mono);color:var(--y);font-size:.85rem}
+.steps{counter-reset:s}
+.step h3{font-size:1.1rem;margin:6px 0}.step p{color:var(--mut);font-size:.92rem}
+.road{border-left:2px solid var(--line);margin-left:6px;display:grid;gap:14px}
+.road .card{margin-left:22px;position:relative}
+.road .card:before{content:"";position:absolute;left:-30px;top:26px;width:12px;height:12px;border-radius:50%;background:var(--y)}
+.road h3{font-size:1.05rem}.road p{color:var(--mut);font-size:.92rem}
+.chart{height:420px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+.chart iframe{width:100%;height:100%;border:0}
+.empty{display:grid;place-items:center;text-align:center;color:var(--mut);padding:30px;height:100%;font-family:var(--mono);font-size:.88rem}
+ .pl{margin-bottom:18px;display:grid;gap:14px}
+.pt{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.pt b{font-size:1.15rem}.pt span{font-family:var(--mono);font-size:.75rem;color:var(--y)}
+.pc{display:flex;align-items:center;gap:10px}
+.pc button{background:var(--bg2);border:1px solid var(--line);color:var(--tx);width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:1rem}
+.pc button.btn{width:52px;height:52px;border:2px solid var(--g);background:var(--g);color:#052212}
+.pc input{flex:1;accent-color:var(--g);min-width:0}
+.pc #tm{font-family:var(--mono);font-size:.78rem;color:var(--mut);min-width:78px;text-align:right}
+.tl{display:grid;gap:6px}
+.tl button{text-align:left;background:none;border:1px solid var(--line);color:var(--tx);padding:11px 14px;border-radius:10px;cursor:pointer;font:inherit;font-size:.92rem}
+.tl button.on{border-color:var(--g);background:rgba(67,224,138,.1)}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.risk{background:#1a1407;border:1px solid #5a4410;color:#f1d98a;border-radius:14px;padding:20px;font-size:.9rem}
+footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:var(--mut);font-size:.8rem;font-family:var(--mono)}
+.rv{opacity:0;transform:translateY(14px);transition:.6s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap"><a class="logo" href="#top">AFRO<b>FROG</b></a><ul><li><a href="#token">Token</a></li><li><a href="#buy">How to buy</a></li><li><a href="#music">Music</a></li><li><a href="#roadmap">Roadmap</a></li><li><a href="#buy" class="btn g" style="padding:8px 18px">Buy</a></li></ul></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div>
+<span class="tag" id="state">Not launched yet</span>
+<h1>AFRO<br><em>FROG</em></h1>
+<p class="l">The memecoin with rhythm. A frog, a pair of headphones and the sound of Afrobeat and amapiano, built for the culture.</p>
+<div class="cta"><a class="btn g" href="#buy">How to Buy</a><a class="btn" href="#community">Join the Community</a></div>
+<div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+<svg class="bob" viewBox="0 0 240 240" role="img" aria-label="Afro Frog mascot: a green frog wearing yellow headphones">
+<ellipse cx="120" cy="214" rx="64" ry="9" fill="#000" opacity=".35"/>
+<circle cx="78" cy="78" r="28" fill="#43e08a"/><circle cx="162" cy="78" r="28" fill="#43e08a"/>
+<ellipse cx="120" cy="136" rx="84" ry="72" fill="#43e08a"/>
+<circle cx="78" cy="78" r="17" fill="#fff"/><circle cx="162" cy="78" r="17" fill="#fff"/>
+<circle cx="82" cy="80" r="8" fill="#06110b"/><circle cx="158" cy="80" r="8" fill="#06110b"/>
+<circle cx="85" cy="77" r="2.6" fill="#fff"/><circle cx="161" cy="77" r="2.6" fill="#fff"/>
+<path d="M76 150 Q120 190 164 150" fill="none" stroke="#06110b" stroke-width="6" stroke-linecap="round"/>
+<circle cx="92" cy="126" r="3.4" fill="#2aa860"/><circle cx="148" cy="126" r="3.4" fill="#2aa860"/>
+<path d="M44 128 Q44 22 120 22 Q196 22 196 128" fill="none" stroke="#ffd23f" stroke-width="10" stroke-linecap="round"/>
+<rect x="28" y="108" width="30" height="54" rx="14" fill="#ffd23f"/><rect x="182" y="108" width="30" height="54" rx="14" fill="#ffd23f"/>
+<rect x="34" y="118" width="12" height="34" rx="6" fill="#c99a0f"/><rect x="194" y="118" width="12" height="34" rx="6" fill="#c99a0f"/>
+</svg>
+</div></header>
+
+<section id="token" style="background:var(--bg2)"><div class="wrap">
+<div class="kick">// Token</div><h2>Contract &amp; tokenomics</h2>
+<p class="sub">Always check the contract address here before you buy. Anyone can copy a name.</p>
+<div class="ca rv"><span id="cat">Contract address coming soon</span><button class="btn g" id="cp" style="display:none">Copy</button></div>
+<div class="grid" id="tok" style="margin-top:18px"></div>
+</div></section>
+
+<section id="chartsec"><div class="wrap">
+<div class="kick">// Chart</div><h2>Live price</h2>
+<p class="sub">Live data from DexScreener, shown once the token is launched.</p>
+<div class="chart" id="chart"></div>
+</div></section>
+
+<section id="buy" style="background:var(--bg2)"><div class="wrap">
+<div class="kick">// How to buy</div><h2>Three steps</h2><p class="sub">The general process for buying any token on a decentralized exchange.</p>
+<div class="grid steps">
+<div class="card step rv"><h3>Get a wallet</h3><p>Install a crypto wallet that supports the chain Afro Frog launches on. Keep your recovery phrase offline and never share it.</p></div>
+<div class="card step rv"><h3>Fund it</h3><p>Buy the chain’s main coin from an exchange and send it to your wallet. Only use money you can afford to lose.</p></div>
+<div class="card step rv"><h3>Swap</h3><p>Open the exchange link below, paste the verified contract address, and swap for Afro Frog.</p></div>
+</div>
+<div class="cta" id="dexcta" style="margin-top:24px"></div>
+</div></section>
+
+<section id="music"><div class="wrap">
+<div class="kick">// Music</div><h2>Made for the culture</h2><p class="sub">Music from the creator behind Afro Frog.</p>
+<div id="player"></div><div class="grid" id="trk"></div>
+</div></section>
+
+<section id="roadmap" style="background:var(--bg2)"><div class="wrap">
+<div class="kick">// Roadmap</div><h2>The plan</h2><p class="sub">These are plans, not promises. Things can change.</p>
+<div class="road" id="road"></div>
+</div></section>
+
+<section id="community"><div class="wrap">
+<div class="kick">// Community</div><h2>Join the vibe</h2><p class="sub" id="csub"></p>
+<div class="links" id="links"></div>
+<div class="risk" style="margin-top:34px"><b>Risk warning.</b> Afro Frog is a memecoin and a highly speculative asset. It may lose all of its value. Nothing on this page is financial advice, and no profit or return is promised. Do your own research and only spend what you can afford to lose.</div>
+</div></section>
+<footer>© <span id="yr"></span> Afro Frog. Community project. Not financial advice.</footer>
+
+<script>
+/* ===== EDIT ME ===== */
+const CFG={
+ contract:"",     // token contract address, once launched
+ chain:"solana",  // chain name as DexScreener uses it, e.g. solana, ethereum, bsc, base
+ dexUrl:"",       // full link to buy, e.g. a Raydium, Uniswap or PancakeSwap link
+ x:"",            // full link to your X page
+ telegram:"",     // full link to your Telegram group
+ tracks:[]        // e.g. [{title:"My song",src:"music/song1.mp3",url:"https://audiomack.com/..."}]  src = plays on this site (only your own music), url = adds a link
+};
+const TOKENOMICS=[]; // e.g. [["Total supply","1,000,000,000"],["Buy / sell tax","0%"],["Liquidity","100% locked"]]
+const ROAD=[
+ ["Phase 1: Hatch","Finalize the token details, publish the contract address and open the community."],
+ ["Phase 2: Beat drop","Launch on a decentralized exchange and share the first Afro Frog music release."],
+ ["Phase 3: Jam session","Grow the community, run music and meme contests, and work with artists."],
+ ["Phase 4: World tour","Explore listings and partnerships if the community and the project are ready."]];
+/* ===== code ===== */
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const safe=u=>/^https:\/\//.test(u)?u:"";
+const live=!!CFG.contract;
+if(live){$("#state").textContent="Live";$("#cat").textContent=CFG.contract;$("#cp").style.display="";
+ $("#cp").onclick=async()=>{try{await navigator.clipboard.writeText(CFG.contract)}catch(e){const t=document.createElement("textarea");t.value=CFG.contract;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove()}$("#cp").textContent="Copied";setTimeout(()=>$("#cp").textContent="Copy",1800)};
+ $("#chart").innerHTML=`<iframe title="Afro Frog live chart" loading="lazy" src="https://dexscreener.com/${encodeURIComponent(CFG.chain)}/${encodeURIComponent(CFG.contract)}?embed=1&theme=dark&trades=0&info=0"></iframe>`}
+else $("#chart").innerHTML='<div class="empty">Not launched yet.<br>The live chart appears here once the contract address is added.</div>';
+$("#tok").innerHTML=TOKENOMICS.length?TOKENOMICS.map(t=>`<div class="card tok rv"><b>${esc(t[1])}</b><span>${esc(t[0])}</span></div>`).join(""):'<div class="card tok" style="grid-column:1/-1"><b>To be announced</b><span>Supply, taxes and allocations will be published before launch.</span></div>';
+$("#dexcta").innerHTML=safe(CFG.dexUrl)?`<a class="btn g" href="${esc(CFG.dexUrl)}" target="_blank" rel="noopener">Open exchange</a>`:'<span style="color:var(--mut);font-family:var(--mono);font-size:.85rem">The exchange link will appear here at launch.</span>';
+const T=CFG.tracks.filter(t=>safe(t.url)),PL=CFG.tracks.filter(t=>t.src);
+$("#trk").innerHTML=T.length?T.map(t=>`<a class="card rv" href="${esc(t.url)}" target="_blank" rel="noopener"><h3 style="font-size:1.1rem">🎵 ${esc(t.title)}</h3><p style="color:var(--mut);font-size:.9rem;margin-top:6px">Listen on streaming</p></a>`).join(""):(PL.length?"":'<div class="card" style="grid-column:1/-1;color:var(--mut)">Music is coming soon.</div>');
+if(PL.length){let cur=0;const mm=n=>Math.floor(n/60)+":"+String(Math.floor(n%60)).padStart(2,"0");
+ $("#player").innerHTML=`<div class="card pl"><div class="pt"><b id="tn"></b><span id="ts">Afro Frog Radio</span></div><audio id="au" preload="none"></audio><div class="pc"><button id="bp" aria-label="Previous track">⏮</button><button id="bg" class="btn" aria-label="Play">▶</button><button id="bn" aria-label="Next track">⏭</button><input id="sk" type="range" min="0" max="100" value="0" aria-label="Seek"><span id="tm">0:00</span></div><div class="tl" id="tl">${PL.map((t,i)=>`<button data-i="${i}">${esc(t.title)}</button>`).join("")}</div></div>`;
+ const au=$("#au"),bg=$("#bg");
+ const load=(i,go)=>{cur=(i+PL.length)%PL.length;au.src=PL[cur].src;$("#tn").textContent=PL[cur].title;$("#ts").textContent="Afro Frog Radio";$("#sk").value=0;document.querySelectorAll("#tl button").forEach((b,j)=>b.classList.toggle("on",j===cur));if(go)au.play().catch(()=>{$("#ts").textContent="Tap play to start"})};
+ bg.onclick=()=>{if(!au.src||au.ended)load(cur,true);else au.paused?au.play().catch(()=>{}):au.pause()};
+ $("#bp").onclick=()=>load(cur-1,true);$("#bn").onclick=()=>load(cur+1,true);
+ $("#tl").onclick=e=>{const b=e.target.closest("button");if(b)load(+b.dataset.i,true)};
+ au.onplay=()=>{bg.textContent="⏸";bg.setAttribute("aria-label","Pause")};au.onpause=()=>{bg.textContent="▶";bg.setAttribute("aria-label","Play")};
+ au.onended=()=>load(cur+1,true);au.onerror=()=>{$("#ts").textContent="Could not load this track"};
+ au.ontimeupdate=()=>{if(au.duration){$("#sk").value=au.currentTime/au.duration*100;$("#tm").textContent=mm(au.currentTime)+" / "+mm(au.duration)}};
+ $("#sk").oninput=e=>{if(au.duration)au.currentTime=e.target.value/100*au.duration};
+ load(0,false)}
+$("#road").innerHTML=ROAD.map(r=>`<div class="card rv"><h3>${esc(r[0])}</h3><p>${esc(r[1])}</p></div>`).join("");
+const L=[["X",CFG.x],["Telegram",CFG.telegram]].filter(l=>safe(l[1]));
+$("#links").innerHTML=L.map((l,i)=>`<a class="btn${i?"":" g"}" href="${esc(l[1])}" target="_blank" rel="noopener">${l[0]}</a>`).join("");
+$("#csub").textContent=L.length?"Follow along, share memes and help shape what Afro Frog becomes.":"Community links are coming soon.";
+$("#yr").textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
